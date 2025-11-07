@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Count Words</title>
+</head>
+<body>
+
+<script>
+  let input = prompt("Enter a sentence:");
+
+  if (input.trim() === "") {
+    alert("No words found.");
+  } else {
+    let words = input.trim().split(/\s+/);
+    alert("Number of words: " + words.length);
+  }
+</script>
+
+</body>
+</html>
